@@ -16,7 +16,7 @@ Responses:
   - Parameter(s) error: Return 400.
   - Otherwise: Return 500.
 
-### News structure:
+### News structure
 
 Example:
 ```json
@@ -24,7 +24,6 @@ Example:
     "date": 1689435890906,
     "news_type": "Global",
     "news_list": [
-        ...
         {
             "date": 1689206400000,
             "title": "TB về Đăng ký học học kỳ 1/2023-2024 (TB số 1) ",
